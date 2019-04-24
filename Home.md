@@ -1,6 +1,6 @@
 Welcome to the Sprout wiki!
 
-``# Database Schema
+> # Database Schema
 
 User
 | column name     | data type | details                   |
@@ -38,7 +38,7 @@ Like
 | post_id      | integer   | not null, indexed, foreign key |
 | created_at   | datetime  | not null                       |
 | updated_at   | datetime  | not null                       |
-``
+> 
 | column name  | data type | details                        |
 |--------------|-----------|--------------------------------|
 | id           | integer   | not null, primary              |
