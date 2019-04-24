@@ -1,8 +1,8 @@
 Welcome to the Sprout wiki!
 
-> # Database Schema
+# Database Schema
 
-User
+    User
 | column name     | data type | details                   |
 |-----------------|-----------|---------------------------|
 | id              | integer   | not null, primary         |
@@ -31,14 +31,6 @@ Follow
 | updated_at   | datetime  | not null                       |
 
 Like
-| column name  | data type | details                        |
-|--------------|-----------|--------------------------------|
-| id           | integer   | not null, primary              |
-| user_id      | integer   | not null, indexed, foreign key |
-| post_id      | integer   | not null, indexed, foreign key |
-| created_at   | datetime  | not null                       |
-| updated_at   | datetime  | not null                       |
-> 
 | column name  | data type | details                        |
 |--------------|-----------|--------------------------------|
 | id           | integer   | not null, primary              |
