@@ -12,7 +12,7 @@ Welcome to the Sprout wiki!
 | created_at      | datetime  | not null                  |
 | updated_at      | datetime  | not null                  |
 
-Post
+    Post
 | column name  | data type | details           |
 |--------------|-----------|-------------------|
 | id           | integer   | not null, primary |
@@ -21,7 +21,7 @@ Post
 | created_at   | datetime  | not null          |
 | updated_at   | datetime  | not null          |
 
-Follow
+     Follow
 | column name  | data type | details                        |
 |--------------|-----------|--------------------------------|
 | id           | integer   | not null, primary              |
@@ -30,7 +30,7 @@ Follow
 | created_at   | datetime  | not null                       |
 | updated_at   | datetime  | not null                       |
 
-Like
+    Like
 | column name  | data type | details                        |
 |--------------|-----------|--------------------------------|
 | id           | integer   | not null, primary              |
