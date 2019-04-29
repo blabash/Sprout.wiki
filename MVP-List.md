@@ -5,7 +5,7 @@ Sprout is a Tumblr clone!  Users can blog and share media with other users at th
 * A demo user so guests can take it for a spin
 * Login is required for certain functionality i.e. following users, liking/creating posts...
 
-## 2. Hosting on Heroku
+## 2. Hosting on Heroku (half day)
 
 ## 3. Post Form (2 days)
 * A user can make posts with different types of media
@@ -22,5 +22,5 @@ Sprout is a Tumblr clone!  Users can blog and share media with other users at th
 * A user can like another users' posts
 * A post displays how many likes it has
 
-## 7. Production README (1 day)
+## 7. Production README (half day)
 
