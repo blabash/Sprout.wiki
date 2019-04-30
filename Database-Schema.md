@@ -1,4 +1,4 @@
-# Users
+# `users`
 | column name     | data type | details                   |
 |-----------------|-----------|---------------------------|
 | `id`              | integer   | not null, primary key     |
@@ -10,7 +10,7 @@
 * index on `username`, unique: true
 * index on `session_token`, unique: true
 
-# Posts
+# `posts`
 | column name  | data type | details                        |
 |--------------|-----------|--------------------------------|
 | `id`           | integer   | not null, primary key          |
@@ -22,17 +22,16 @@
 | `updated_at`   | datetime  | not null                       |
 * index on `user_id`
 
-# Likes
+# `likes`
 | column name  | data type | details                        |
 |--------------|-----------|--------------------------------|
 | `user_id`      | integer   | not null, indexed, foreign key |
 | `post_id`      | integer   | not null, indexed, foreign key |
 | `created_at`   | datetime  | not null                       |
 | `updated_at`   | datetime  | not null                       |
-* index on `user_id`: unique: true
-* index on `post_id`: unique: true
+* index on `[:user_id, :post_id]`: unique: true
 
-# Follows
+# `Follows`
 | column name  | data type | details                        |
 |--------------|-----------|--------------------------------|
 | `user_id`      | integer   | not null, indexed, foreign key |
