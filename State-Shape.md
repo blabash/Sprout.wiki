@@ -1,4 +1,5 @@
-```{
+```javascript
+{
   entities: {
     users: {
       1: {
@@ -20,7 +21,7 @@
       1: {
         id: 1, 
         userId: 1, 
-        post_type: image, 
+        postType: image, 
         title: "Me and my boys", 
         body: "Taught them a new word today! 'Dracarys'", 
         attachments: [], 
@@ -29,7 +30,7 @@
       2: {
         id: 2, 
         userId: 2, 
-        post_type: text, 
+        postType: text, 
         title: "Went to the top today", 
         body: "View from the top of the Wall is amazing!  Kinda creepy to think what might be out there though...", 
         attachments: [], 
@@ -37,12 +38,28 @@
       }, 
     }, 
     follows: { 
-      2: {}, //key is a user_id
-      12: {}, 
+      2: {
+        id: 2,
+        userId: 1,
+        followerId: 2,
+      },
+      12: {
+        id: 12,
+        userId: 2,
+        followerId: 1,
+      } 
     }, 
     likes: {
-      76: {}, //key is a post_id
-      67: {}, 
+      76: {
+        id: 76,
+        userId: 2,
+        postId: 1,
+      },
+      67: {
+        id: 67,
+        userId: 3,
+        postId: 4,
+      }, 
     }, 
   session: {
     currentUser: 2,
