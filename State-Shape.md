@@ -34,11 +34,11 @@
         likes: [73, 4, 67]
       }, 
     }, 
-    Follows: { 
+    follows: { 
       2: {}, //key is a user_id
       12: {}, 
     }, 
-    Likes: {
+    likes: {
       76: {}, //key is a post_id
       67: {}, 
     }, 
