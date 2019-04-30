@@ -7,8 +7,10 @@ Sprout is a Tumblr clone!  Users can blog and share media with other users at th
 
 ## 2. Hosting on Heroku (half day)
 
-## 3. Post Form (2 days)
+## 3. Post-CRUD (2 days)
 * A user can make posts with different types of media
+* A user can edit their posts
+* A user can delete their posts
 
 ## 4. Feed (2 days)
 * A user can see a feed of posts
