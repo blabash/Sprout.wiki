@@ -24,7 +24,7 @@
         postType: image, 
         title: "Me and my boys", 
         body: "Taught them a new word today! 'Dracarys'", 
-        attachments: [], 
+        imageUrl: "https://i.imgur.com/FhsQMfP.jpg", 
         likes: [6, 42]
       }, 
       2: {
@@ -33,7 +33,7 @@
         postType: text, 
         title: "Went to the top today", 
         body: "View from the top of the Wall is amazing!  Kinda creepy to think what might be out there though...", 
-        attachments: [], 
+        imageUrl: "https://i.imgur.com/FhsQMfP.jpg", 
         likes: [73, 4, 67]
       }, 
     }, 
