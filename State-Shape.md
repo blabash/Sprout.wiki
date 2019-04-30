@@ -5,13 +5,15 @@
         id: 1, 
         username: "Daenerys Targaryen", 
         postIds: [1, 27, 5], 
-        likes: [3, 72, 22]
+        likes: [3, 72, 22],
+        profilePicUrl: "https://i.imgur.com/FhsQMfP.jpg"
       }, 
       2: {
         id: 2, 
         username: "Jon Snow", 
         postIds: [12, 16], 
-        likes: [7, 132, 1]
+        likes: [7, 132, 1],
+        profilePicUrl: "https://i.imgur.com/FhsQMfP.jpg"
       } 
     }, 
     posts: {
@@ -43,9 +45,9 @@
       67: {}, 
     }, 
   session: {
-    currentUser: {
-      userId: 2, 
-    } 
+    currentUser: 2,
   }, 
-  errors: ["Password or Username is incorrect"]
+  errors: {
+    login: ["Invalid credentials"],
+    posts: ["Post cannot be blank"],
 }
