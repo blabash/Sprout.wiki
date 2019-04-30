@@ -1,5 +1,5 @@
 Welcome to the Sprout wiki!
 
-See sidebar for details.
+See sidebar Pages for details.
 
 (Site link coming soon)
