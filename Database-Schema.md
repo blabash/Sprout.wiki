@@ -25,15 +25,17 @@
 # `likes`
 | column name  | data type | details                        |
 |--------------|-----------|--------------------------------|
+| `id`      | integer   | not null, indexed, primary key |
 | `user_id`      | integer   | not null, indexed, foreign key |
 | `post_id`      | integer   | not null, indexed, foreign key |
 | `created_at`   | datetime  | not null                       |
 | `updated_at`   | datetime  | not null                       |
 * index on `[:user_id, :post_id]`: unique: true
 
-# `Follows`
+# `follows`
 | column name  | data type | details                        |
 |--------------|-----------|--------------------------------|
+| `id`      | integer   | not null, indexed, primary key |
 | `user_id`      | integer   | not null, indexed, foreign key |
 | `follower_id`  | integer   | not null, indexed, foreign key |
 | `created_at`   | datetime  | not null                       |
