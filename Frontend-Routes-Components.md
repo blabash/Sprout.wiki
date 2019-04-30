@@ -13,7 +13,7 @@
     * Post Index
         * Post Form
         * Post Index Item
-* `/users/:user_id`
+* `/users/:userId`
     * Profile
     * Post Index
         * Post Index Item
