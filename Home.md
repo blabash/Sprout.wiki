@@ -1,6 +1,6 @@
 Welcome to the Sprout wiki!
 
-[Sprout](www.google.com)
+[Sprout](https://sprout-blogs.herokuapp.com/#/)
 
 * [MVP List](https://github.com/blabash/Sprout/wiki/MVP-List)
 
